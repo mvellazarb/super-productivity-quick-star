@@ -1,0 +1,12 @@
+{
+  "id": "quick-star",
+  "name": "Quick Star",
+  "version": "1.0.0",
+  "manifestVersion": 1,
+  "minSupVersion": "19.3.1",
+  "description": "Tap the star on an open task or use the Toggle star shortcut. A star sets High priority, removing it clears priority to None. Starring replaces Low or Medium. Only the current task is changed.",
+  "author": "ChatGPT",
+  "hooks": [],
+  "permissions": ["getTasks", "getFocusedTask", "updateTask", "registerShortcut", "showSnack"],
+  "dataSharing": []
+}
