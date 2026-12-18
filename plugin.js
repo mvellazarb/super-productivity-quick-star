@@ -60,7 +60,7 @@
       // Resolve the latest value by ID, even after a remote update or reorder.
       const t = (await api.getTasks()).find(task => task.id === id);
       if (disposed || (origin && (!origin.isConnected || origin.dataset.taskId !== id))) return;
-      if (!t || t.isDone || t.wontDoOn) {
+      if (!t || t.isDone) {
         notify('Choose an open task to change its star.');
         return;
       }
